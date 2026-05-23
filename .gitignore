@@ -1,0 +1,16 @@
+dataset/
+HAM10000_images_part_1/
+HAM10000_images_part_2/
+
+*.h5
+
+__pycache__/
+*.pyc
+
+venv/
+.venv/
+
+.history/
+
+current.jpg
+previous.jpg
